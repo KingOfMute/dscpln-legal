@@ -1,0 +1,6 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>dscpln uploader - connected</title>
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.6}textarea{width:100%;height:110px;font-family:monospace;font-size:13px}button{font-size:16px;padding:8px 16px;margin-top:8px}</style></head><body>
+<h1>dscpln uploader</h1><p id="msg">Copy the text below and give it to Claude to finish connecting. It works once and expires in a few minutes.</p>
+<textarea id="u" readonly></textarea><br><button onclick="navigator.clipboard.writeText(document.getElementById('u').value);this.textContent='Copied'">Copy</button>
+<script>var u=location.href;document.getElementById('u').value=u;if(location.search.indexOf('error=')>=0){document.getElementById('msg').textContent='TikTok returned an error (shown below). Nothing was connected.';}</script>
+</body></html>
